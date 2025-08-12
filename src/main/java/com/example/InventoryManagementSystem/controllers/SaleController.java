@@ -29,7 +29,7 @@ public class SaleController {
         return ResponseEntity.ok(saleDTOs);
     }
 
-    @PostMapping("/product/{productId}")
+    @PostMapping("/products/{productId}/sales")
     public ResponseEntity<?> addSaleToProduct(@PathVariable Long productId, @RequestBody Sale sale) {
         try {
             Sale savedSale = saleService.addSaleToProduct(productId, sale);
